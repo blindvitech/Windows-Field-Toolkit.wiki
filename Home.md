@@ -603,13 +603,28 @@ Documentation
   Comprehensive machine report.
 
 01_Diagnostics / 02_Network / 03_Windows_Repair / 04_Logs_and_Backup
-  Core everyday field utilities.
+  Core everyday field diagnostics, networking, repair support, logging, and
+  backup utilities.
 
 05_Security_and_Accounts through 13_Network_Triage
-  Focused diagnostic and inventory groups.
+  Focused security, hardware, intake, Windows-state, and network diagnostic
+  groups.
+
+14_Windows_Configuration
+  Windows build/edition, .NET, pagefile, hibernation/Fast Startup,
+  virtualization-feature, and pending-reboot status.
+
+15_Storage_and_Recovery
+  Disk/partition layout, BitLocker protector summary, shadow-copy inventory,
+  and non-destructive Robocopy recovery assistance.
 
 16_Browser_and_Network_Sanity through 24_Software_and_Licensing
-  Advanced diagnostic surfaces.
+  Advanced browser/network, remote-access, policy, update-readiness, storage,
+  reliability, performance, security-posture, software, and licensing
+  diagnostics.
+
+25_Peripherals
+  Peripheral and connected-device inventory.
 
 26_Tools
   Self-Test, Foundation Health, Known-Good rebuild, report indexing, search,

@@ -1,4 +1,4 @@
-Welcome to the Windows-Field-Toolkit wiki! A portable Toolkit that is 990.1Kb zipped, 2MB unzipped. Easy to carry anywhere without the bloat of a 500MB installer but has the power of a portable helpdesk. 
+Welcome to the Windows-Field-Toolkit wiki! A portable Toolkit that is 990.9Kb zipped, 2MB unzipped. Easy to carry anywhere without the bloat of a 500MB installer but has the power of a portable helpdesk. 
 
 WINDOWS CMD FIELD TECH TOOLKIT v4
 =================================

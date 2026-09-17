@@ -627,8 +627,7 @@ Documentation
   Peripheral and connected-device inventory.
 
 26_Tools
-  Self-Test, Foundation Health, Known-Good rebuild, report indexing, search,
-  and supporting toolkit utilities.
+  Technician field helpers and toolkit-maintenance utilities, including PKTMON capture/status, serial/service-tag and machine-ID helpers, automatic OEM support-page lookup, vendor/support/research links, report indexing, Menu Search, Self-Test, Foundation Health, and Known-Good rebuild.
 
 27_Support_Bundle
   Support-bundle and share-safe workflows.

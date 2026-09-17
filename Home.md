@@ -14,9 +14,13 @@ Primary launcher:
 
 Toolkit surface:
   Basic:     25 tools
+
   Advanced:  76 tools
+
   Tools:     43 tools
+
   Repair:    14 tools
+
   Total:    158 numbered tools
 
 For a full handoff/release description, also read:
